@@ -1,0 +1,10 @@
+{
+  "name": "Yashika - AI Personal Assistant",
+  "description": "A respectful, intelligent, and caring AI personal assistant.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
